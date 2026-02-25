@@ -8,12 +8,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/dto"
-	relaycommon "github.com/QuantumNous/new-api/relay/common"
-	"github.com/QuantumNous/new-api/relay/helper"
-	"github.com/QuantumNous/new-api/service"
-	"github.com/QuantumNous/new-api/types"
+	"ai-api/common"
+	"ai-api/dto"
+	relaycommon "ai-api/relay/common"
+	"ai-api/relay/helper"
+	"ai-api/service"
+	"ai-api/types"
 
 	"github.com/gin-gonic/gin"
 )

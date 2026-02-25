@@ -1,11 +1,11 @@
 package router
 
 import (
-	"github.com/QuantumNous/new-api/constant"
-	"github.com/QuantumNous/new-api/controller"
-	"github.com/QuantumNous/new-api/middleware"
-	"github.com/QuantumNous/new-api/relay"
-	"github.com/QuantumNous/new-api/types"
+	"ai-api/constant"
+	"ai-api/controller"
+	"ai-api/middleware"
+	"ai-api/relay"
+	"ai-api/types"
 
 	"github.com/gin-gonic/gin"
 )

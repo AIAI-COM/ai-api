@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/QuantumNous/new-api/common"
+	"ai-api/common"
 	"github.com/go-redis/redis/v8"
 )
 

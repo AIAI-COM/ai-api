@@ -8,10 +8,10 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/QuantumNous/new-api/dto"
-	"github.com/QuantumNous/new-api/relay/channel"
-	"github.com/QuantumNous/new-api/relay/common"
-	"github.com/QuantumNous/new-api/types"
+	"ai-api/dto"
+	"ai-api/relay/channel"
+	"ai-api/relay/common"
+	"ai-api/types"
 
 	"github.com/gin-gonic/gin"
 )

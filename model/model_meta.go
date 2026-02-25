@@ -3,7 +3,7 @@ package model
 import (
 	"strconv"
 
-	"github.com/QuantumNous/new-api/common"
+	"ai-api/common"
 
 	"gorm.io/gorm"
 )

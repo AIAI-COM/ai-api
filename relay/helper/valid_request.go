@@ -7,11 +7,11 @@ import (
 	"math"
 	"strings"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/dto"
-	"github.com/QuantumNous/new-api/logger"
-	relayconstant "github.com/QuantumNous/new-api/relay/constant"
-	"github.com/QuantumNous/new-api/types"
+	"ai-api/common"
+	"ai-api/dto"
+	"ai-api/logger"
+	relayconstant "ai-api/relay/constant"
+	"ai-api/types"
 
 	"github.com/gin-gonic/gin"
 )

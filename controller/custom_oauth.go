@@ -9,9 +9,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/model"
-	"github.com/QuantumNous/new-api/oauth"
+	"ai-api/common"
+	"ai-api/model"
+	"ai-api/oauth"
 	"github.com/gin-gonic/gin"
 )
 

@@ -7,9 +7,9 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/dto"
-	"github.com/QuantumNous/new-api/logger"
+	"ai-api/common"
+	"ai-api/dto"
+	"ai-api/logger"
 )
 
 type AwsClaudeRequest struct {

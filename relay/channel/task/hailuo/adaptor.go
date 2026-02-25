@@ -9,17 +9,17 @@ import (
 	"strings"
 	"time"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/model"
+	"ai-api/common"
+	"ai-api/model"
 	"github.com/gin-gonic/gin"
 	"github.com/pkg/errors"
 
-	"github.com/QuantumNous/new-api/constant"
-	"github.com/QuantumNous/new-api/dto"
-	"github.com/QuantumNous/new-api/relay/channel"
-	taskcommon "github.com/QuantumNous/new-api/relay/channel/task/taskcommon"
-	relaycommon "github.com/QuantumNous/new-api/relay/common"
-	"github.com/QuantumNous/new-api/service"
+	"ai-api/constant"
+	"ai-api/dto"
+	"ai-api/relay/channel"
+	taskcommon "ai-api/relay/channel/task/taskcommon"
+	relaycommon "ai-api/relay/common"
+	"ai-api/service"
 )
 
 // https://platform.minimaxi.com/docs/api-reference/video-generation-intro

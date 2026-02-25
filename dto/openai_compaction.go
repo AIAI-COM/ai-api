@@ -3,7 +3,7 @@ package dto
 import (
 	"encoding/json"
 
-	"github.com/QuantumNous/new-api/types"
+	"ai-api/types"
 )
 
 type OpenAIResponsesCompactionResponse struct {

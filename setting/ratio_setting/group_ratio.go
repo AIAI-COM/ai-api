@@ -4,9 +4,9 @@ import (
 	"encoding/json"
 	"errors"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/setting/config"
-	"github.com/QuantumNous/new-api/types"
+	"ai-api/common"
+	"ai-api/setting/config"
+	"ai-api/types"
 )
 
 var defaultGroupRatio = map[string]float64{

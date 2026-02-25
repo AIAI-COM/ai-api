@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/dto"
+	"ai-api/common"
+	"ai-api/dto"
 )
 
 func normalizeChatImageURLToString(v any) any {

@@ -3,12 +3,12 @@ package helper
 import (
 	"fmt"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/logger"
-	relaycommon "github.com/QuantumNous/new-api/relay/common"
-	"github.com/QuantumNous/new-api/setting/operation_setting"
-	"github.com/QuantumNous/new-api/setting/ratio_setting"
-	"github.com/QuantumNous/new-api/types"
+	"ai-api/common"
+	"ai-api/logger"
+	relaycommon "ai-api/relay/common"
+	"ai-api/setting/operation_setting"
+	"ai-api/setting/ratio_setting"
+	"ai-api/types"
 
 	"github.com/gin-gonic/gin"
 )

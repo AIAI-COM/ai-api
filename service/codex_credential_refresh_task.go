@@ -8,10 +8,10 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/constant"
-	"github.com/QuantumNous/new-api/logger"
-	"github.com/QuantumNous/new-api/model"
+	"ai-api/common"
+	"ai-api/constant"
+	"ai-api/logger"
+	"ai-api/model"
 
 	"github.com/bytedance/gopkg/util/gopool"
 )

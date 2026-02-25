@@ -3,9 +3,9 @@ package ali
 import (
 	"strings"
 
-	"github.com/QuantumNous/new-api/dto"
-	"github.com/QuantumNous/new-api/logger"
-	"github.com/QuantumNous/new-api/service"
+	"ai-api/dto"
+	"ai-api/logger"
+	"ai-api/service"
 	"github.com/gin-gonic/gin"
 )
 

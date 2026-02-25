@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/QuantumNous/new-api/types"
+	"ai-api/types"
 	"github.com/gin-gonic/gin"
 )
 

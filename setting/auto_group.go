@@ -1,7 +1,7 @@
 package setting
 
 import (
-	"github.com/QuantumNous/new-api/common"
+	"ai-api/common"
 )
 
 var autoGroups = []string{

@@ -6,10 +6,10 @@ import (
 	"encoding/json"
 	"time"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/constant"
-	"github.com/QuantumNous/new-api/dto"
-	commonRelay "github.com/QuantumNous/new-api/relay/common"
+	"ai-api/common"
+	"ai-api/constant"
+	"ai-api/dto"
+	commonRelay "ai-api/relay/common"
 )
 
 type TaskStatus string

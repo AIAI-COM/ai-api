@@ -1,9 +1,9 @@
 package service
 
 import (
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/constant"
-	"github.com/QuantumNous/new-api/dto"
+	"ai-api/common"
+	"ai-api/constant"
+	"ai-api/dto"
 	"github.com/gin-gonic/gin"
 )
 

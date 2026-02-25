@@ -5,12 +5,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/logger"
-	"github.com/QuantumNous/new-api/model"
-	relaycommon "github.com/QuantumNous/new-api/relay/common"
-	"github.com/QuantumNous/new-api/setting/model_setting"
-	"github.com/QuantumNous/new-api/types"
+	"ai-api/common"
+	"ai-api/logger"
+	"ai-api/model"
+	relaycommon "ai-api/relay/common"
+	"ai-api/setting/model_setting"
+	"ai-api/types"
 
 	"github.com/shopspring/decimal"
 

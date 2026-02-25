@@ -1,8 +1,8 @@
 package middleware
 
 import (
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/service"
+	"ai-api/common"
+	"ai-api/service"
 	"github.com/gin-gonic/gin"
 )
 

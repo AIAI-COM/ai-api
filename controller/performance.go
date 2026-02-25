@@ -6,7 +6,7 @@ import (
 	"runtime"
 	"time"
 
-	"github.com/QuantumNous/new-api/common"
+	"ai-api/common"
 	"github.com/gin-gonic/gin"
 )
 

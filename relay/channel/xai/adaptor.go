@@ -6,13 +6,13 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/QuantumNous/new-api/dto"
-	"github.com/QuantumNous/new-api/relay/channel"
-	"github.com/QuantumNous/new-api/relay/channel/openai"
-	relaycommon "github.com/QuantumNous/new-api/relay/common"
-	"github.com/QuantumNous/new-api/types"
+	"ai-api/dto"
+	"ai-api/relay/channel"
+	"ai-api/relay/channel/openai"
+	relaycommon "ai-api/relay/common"
+	"ai-api/types"
 
-	"github.com/QuantumNous/new-api/relay/constant"
+	"ai-api/relay/constant"
 
 	"github.com/gin-gonic/gin"
 )

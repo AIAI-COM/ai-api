@@ -3,7 +3,7 @@ package baidu
 import (
 	"time"
 
-	"github.com/QuantumNous/new-api/dto"
+	"ai-api/dto"
 )
 
 type BaiduMessage struct {

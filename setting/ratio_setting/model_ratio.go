@@ -3,9 +3,9 @@ package ratio_setting
 import (
 	"strings"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/setting/operation_setting"
-	"github.com/QuantumNous/new-api/types"
+	"ai-api/common"
+	"ai-api/setting/operation_setting"
+	"ai-api/types"
 )
 
 // from songquanpeng/one-api

@@ -6,8 +6,8 @@ import (
 	"io"
 	"net/http"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/logger"
+	"ai-api/common"
+	"ai-api/logger"
 
 	"github.com/gin-gonic/gin"
 )

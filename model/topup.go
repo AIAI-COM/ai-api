@@ -4,8 +4,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/logger"
+	"ai-api/common"
+	"ai-api/logger"
 
 	"github.com/shopspring/decimal"
 	"gorm.io/gorm"

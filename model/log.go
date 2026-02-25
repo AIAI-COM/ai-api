@@ -6,9 +6,9 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/logger"
-	"github.com/QuantumNous/new-api/types"
+	"ai-api/common"
+	"ai-api/logger"
+	"ai-api/types"
 
 	"github.com/gin-gonic/gin"
 

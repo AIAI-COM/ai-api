@@ -9,13 +9,13 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/dto"
-	"github.com/QuantumNous/new-api/logger"
-	"github.com/QuantumNous/new-api/model"
-	"github.com/QuantumNous/new-api/service"
-	"github.com/QuantumNous/new-api/setting"
-	"github.com/QuantumNous/new-api/setting/system_setting"
+	"ai-api/common"
+	"ai-api/dto"
+	"ai-api/logger"
+	"ai-api/model"
+	"ai-api/service"
+	"ai-api/setting"
+	"ai-api/setting/system_setting"
 
 	"github.com/gin-gonic/gin"
 )

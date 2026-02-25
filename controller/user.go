@@ -10,15 +10,15 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/dto"
-	"github.com/QuantumNous/new-api/i18n"
-	"github.com/QuantumNous/new-api/logger"
-	"github.com/QuantumNous/new-api/model"
-	"github.com/QuantumNous/new-api/service"
-	"github.com/QuantumNous/new-api/setting"
+	"ai-api/common"
+	"ai-api/dto"
+	"ai-api/i18n"
+	"ai-api/logger"
+	"ai-api/model"
+	"ai-api/service"
+	"ai-api/setting"
 
-	"github.com/QuantumNous/new-api/constant"
+	"ai-api/constant"
 
 	"github.com/gin-contrib/sessions"
 	"github.com/gin-gonic/gin"

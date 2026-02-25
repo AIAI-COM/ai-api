@@ -9,12 +9,12 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/constant"
-	"github.com/QuantumNous/new-api/model"
-	"github.com/QuantumNous/new-api/service"
-	"github.com/QuantumNous/new-api/setting/operation_setting"
-	"github.com/QuantumNous/new-api/types"
+	"ai-api/common"
+	"ai-api/constant"
+	"ai-api/model"
+	"ai-api/service"
+	"ai-api/setting/operation_setting"
+	"ai-api/types"
 
 	"github.com/shopspring/decimal"
 

@@ -5,8 +5,8 @@ import (
 	"encoding/json"
 	"io"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/constant"
+	"ai-api/common"
+	"ai-api/constant"
 
 	"github.com/gin-gonic/gin"
 )

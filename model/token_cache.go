@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/constant"
+	"ai-api/common"
+	"ai-api/constant"
 )
 
 func cacheSetToken(token Token) error {

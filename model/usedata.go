@@ -5,7 +5,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/QuantumNous/new-api/common"
+	"ai-api/common"
 	"gorm.io/gorm"
 )
 

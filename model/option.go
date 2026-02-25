@@ -5,13 +5,13 @@ import (
 	"strings"
 	"time"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/setting"
-	"github.com/QuantumNous/new-api/setting/config"
-	"github.com/QuantumNous/new-api/setting/operation_setting"
-	"github.com/QuantumNous/new-api/setting/performance_setting"
-	"github.com/QuantumNous/new-api/setting/ratio_setting"
-	"github.com/QuantumNous/new-api/setting/system_setting"
+	"ai-api/common"
+	"ai-api/setting"
+	"ai-api/setting/config"
+	"ai-api/setting/operation_setting"
+	"ai-api/setting/performance_setting"
+	"ai-api/setting/ratio_setting"
+	"ai-api/setting/system_setting"
 )
 
 type Option struct {

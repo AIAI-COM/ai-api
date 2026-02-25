@@ -3,7 +3,7 @@ package middleware
 import (
 	"fmt"
 
-	"github.com/QuantumNous/new-api/common"
+	"ai-api/common"
 	"github.com/gin-gonic/gin"
 )
 

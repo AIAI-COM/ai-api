@@ -1,6 +1,6 @@
 package model_setting
 
-import "github.com/QuantumNous/new-api/setting/config"
+import "ai-api/setting/config"
 
 // GrokSettings defines Grok model configuration.
 type GrokSettings struct {

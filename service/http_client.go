@@ -9,8 +9,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/setting/system_setting"
+	"ai-api/common"
+	"ai-api/setting/system_setting"
 
 	"golang.org/x/net/proxy"
 )

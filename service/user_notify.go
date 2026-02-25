@@ -8,10 +8,10 @@ import (
 	"net/url"
 	"strings"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/dto"
-	"github.com/QuantumNous/new-api/model"
-	"github.com/QuantumNous/new-api/setting/system_setting"
+	"ai-api/common"
+	"ai-api/dto"
+	"ai-api/model"
+	"ai-api/setting/system_setting"
 )
 
 func NotifyRootUser(t string, subject string, content string) {

@@ -15,7 +15,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/QuantumNous/new-api/logger"
+	"ai-api/logger"
 	"github.com/gin-gonic/gin"
 )
 

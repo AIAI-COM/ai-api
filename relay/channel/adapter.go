@@ -4,10 +4,10 @@ import (
 	"io"
 	"net/http"
 
-	"github.com/QuantumNous/new-api/dto"
-	"github.com/QuantumNous/new-api/model"
-	relaycommon "github.com/QuantumNous/new-api/relay/common"
-	"github.com/QuantumNous/new-api/types"
+	"ai-api/dto"
+	"ai-api/model"
+	relaycommon "ai-api/relay/common"
+	"ai-api/types"
 
 	"github.com/gin-gonic/gin"
 )

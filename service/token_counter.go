@@ -9,12 +9,12 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/constant"
-	"github.com/QuantumNous/new-api/dto"
-	relaycommon "github.com/QuantumNous/new-api/relay/common"
-	constant2 "github.com/QuantumNous/new-api/relay/constant"
-	"github.com/QuantumNous/new-api/types"
+	"ai-api/common"
+	"ai-api/constant"
+	"ai-api/dto"
+	relaycommon "ai-api/relay/common"
+	constant2 "ai-api/relay/constant"
+	"ai-api/types"
 
 	"github.com/gin-gonic/gin"
 )

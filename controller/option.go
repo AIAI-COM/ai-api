@@ -6,13 +6,13 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/model"
-	"github.com/QuantumNous/new-api/setting"
-	"github.com/QuantumNous/new-api/setting/console_setting"
-	"github.com/QuantumNous/new-api/setting/operation_setting"
-	"github.com/QuantumNous/new-api/setting/ratio_setting"
-	"github.com/QuantumNous/new-api/setting/system_setting"
+	"ai-api/common"
+	"ai-api/model"
+	"ai-api/setting"
+	"ai-api/setting/console_setting"
+	"ai-api/setting/operation_setting"
+	"ai-api/setting/ratio_setting"
+	"ai-api/setting/system_setting"
 
 	"github.com/gin-gonic/gin"
 )

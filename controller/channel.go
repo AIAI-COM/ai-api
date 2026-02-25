@@ -9,13 +9,13 @@ import (
 	"strings"
 	"time"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/constant"
-	"github.com/QuantumNous/new-api/dto"
-	"github.com/QuantumNous/new-api/model"
-	"github.com/QuantumNous/new-api/relay/channel/gemini"
-	"github.com/QuantumNous/new-api/relay/channel/ollama"
-	"github.com/QuantumNous/new-api/service"
+	"ai-api/common"
+	"ai-api/constant"
+	"ai-api/dto"
+	"ai-api/model"
+	"ai-api/relay/channel/gemini"
+	"ai-api/relay/channel/ollama"
+	"ai-api/service"
 
 	"github.com/gin-gonic/gin"
 )

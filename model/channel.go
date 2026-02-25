@@ -9,10 +9,10 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/constant"
-	"github.com/QuantumNous/new-api/dto"
-	"github.com/QuantumNous/new-api/types"
+	"ai-api/common"
+	"ai-api/constant"
+	"ai-api/dto"
+	"ai-api/types"
 
 	"github.com/samber/lo"
 	"gorm.io/gorm"

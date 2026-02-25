@@ -6,10 +6,10 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/QuantumNous/new-api/dto"
-	"github.com/QuantumNous/new-api/relay/common"
-	relayconstant "github.com/QuantumNous/new-api/relay/constant"
-	"github.com/QuantumNous/new-api/setting/ratio_setting"
+	"ai-api/dto"
+	"ai-api/relay/common"
+	relayconstant "ai-api/relay/constant"
+	"ai-api/setting/ratio_setting"
 	"github.com/gin-gonic/gin"
 )
 

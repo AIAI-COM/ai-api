@@ -11,10 +11,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/i18n"
-	"github.com/QuantumNous/new-api/logger"
-	"github.com/QuantumNous/new-api/model"
+	"ai-api/common"
+	"ai-api/i18n"
+	"ai-api/logger"
+	"ai-api/model"
 	"github.com/gin-gonic/gin"
 )
 

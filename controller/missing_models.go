@@ -3,7 +3,7 @@ package controller
 import (
 	"net/http"
 
-	"github.com/QuantumNous/new-api/model"
+	"ai-api/model"
 
 	"github.com/gin-gonic/gin"
 )

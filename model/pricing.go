@@ -8,10 +8,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/constant"
-	"github.com/QuantumNous/new-api/setting/ratio_setting"
-	"github.com/QuantumNous/new-api/types"
+	"ai-api/common"
+	"ai-api/constant"
+	"ai-api/setting/ratio_setting"
+	"ai-api/types"
 )
 
 type Pricing struct {

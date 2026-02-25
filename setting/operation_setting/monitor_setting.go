@@ -4,7 +4,7 @@ import (
 	"os"
 	"strconv"
 
-	"github.com/QuantumNous/new-api/setting/config"
+	"ai-api/setting/config"
 )
 
 type MonitorSetting struct {

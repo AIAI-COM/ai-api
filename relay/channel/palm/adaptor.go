@@ -6,11 +6,11 @@ import (
 	"io"
 	"net/http"
 
-	"github.com/QuantumNous/new-api/dto"
-	"github.com/QuantumNous/new-api/relay/channel"
-	relaycommon "github.com/QuantumNous/new-api/relay/common"
-	"github.com/QuantumNous/new-api/service"
-	"github.com/QuantumNous/new-api/types"
+	"ai-api/dto"
+	"ai-api/relay/channel"
+	relaycommon "ai-api/relay/common"
+	"ai-api/service"
+	"ai-api/types"
 
 	"github.com/gin-gonic/gin"
 )

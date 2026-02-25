@@ -6,8 +6,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/QuantumNous/new-api/common"
-	"github.com/QuantumNous/new-api/constant"
+	"ai-api/common"
+	"ai-api/constant"
 	"github.com/bytedance/gopkg/util/gopool"
 )
 
