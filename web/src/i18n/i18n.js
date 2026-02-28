@@ -28,6 +28,7 @@ import zhTWTranslation from './locales/zh-TW.json';
 import ruTranslation from './locales/ru.json';
 import jaTranslation from './locales/ja.json';
 import viTranslation from './locales/vi.json';
+import koTranslation from './locales/ko.json';
 
 i18n
   .use(LanguageDetector)
@@ -42,6 +43,7 @@ i18n
       ru: ruTranslation,
       ja: jaTranslation,
       vi: viTranslation,
+      ko: koTranslation,
     },
     fallbackLng: 'en',
     nsSeparator: false,
