@@ -1,9 +1,9 @@
 package replicate
 
 type PredictionResponse struct {
-	Status string           `json:"status"`
-	Output any              `json:"output"`
-	Error  *PredictionError `json:"error"`
+	Status string `json:"status"`
+	Output any    `json:"output"`
+	Error  any    `json:"error"`
 }
 
 type PredictionError struct {

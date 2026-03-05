@@ -191,12 +191,18 @@ func (a *Adaptor) DoResponse(c *gin.Context, resp *http.Response, info *relaycom
 	}
 
 	if prediction.Error != nil {
-		errMsg := prediction.Error.Message
-		if errMsg == "" {
-			errMsg = prediction.Error.Detail
-		}
-		if errMsg == "" {
-			errMsg = prediction.Error.Code
+		var errMsg string
+		switch v := prediction.Error.(type) {
+		case string:
+			errMsg = v
+		case map[string]any:
+			if msg, ok := v["message"].(string); ok && msg != "" {
+				errMsg = msg
+			} else if detail, ok := v["detail"].(string); ok && detail != "" {
+				errMsg = detail
+			} else if code, ok := v["code"].(string); ok && code != "" {
+				errMsg = code
+			}
 		}
 		if errMsg == "" {
 			errMsg = "replicate adaptor: prediction error"
