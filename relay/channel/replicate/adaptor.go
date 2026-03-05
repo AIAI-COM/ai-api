@@ -187,7 +187,7 @@ func (a *Adaptor) DoResponse(c *gin.Context, resp *http.Response, info *relaycom
 
 	var prediction PredictionResponse
 	if err := common.Unmarshal(responseBody, &prediction); err != nil {
-		return nil, types.NewError(fmt.Errorf("replicate adaptor: failed to decode response: %w", err), types.ErrorCodeBadResponseBody)
+		return nil, types.NewError(fmt.Errorf("replicate adaptor: failed to decode response: %w, raw: %s", err, string(responseBody)), types.ErrorCodeBadResponseBody)
 	}
 
 	if prediction.Error != nil {

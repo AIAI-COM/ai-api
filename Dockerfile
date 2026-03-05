@@ -34,5 +34,5 @@ RUN apt-get update \
 
 COPY --from=builder2 /build/ai-api /
 EXPOSE 3000
-WORKDIR /data
+WORKDIR /var/www/html
 ENTRYPOINT ["/ai-api"]
