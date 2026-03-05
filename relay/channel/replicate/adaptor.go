@@ -15,6 +15,7 @@ import (
 	"ai-api/common"
 	"ai-api/constant"
 	"ai-api/dto"
+	"ai-api/logger"
 	"ai-api/relay/channel"
 	relaycommon "ai-api/relay/common"
 	relayconstant "ai-api/relay/constant"
@@ -187,7 +188,8 @@ func (a *Adaptor) DoResponse(c *gin.Context, resp *http.Response, info *relaycom
 
 	var prediction PredictionResponse
 	if err := common.Unmarshal(responseBody, &prediction); err != nil {
-		return nil, types.NewError(fmt.Errorf("replicate adaptor: failed to decode response: %w, raw: %s", err, string(responseBody)), types.ErrorCodeBadResponseBody)
+		logger.LogError(c, fmt.Sprintf("replicate adaptor: failed to decode response: %s, raw: %s", err.Error(), string(responseBody)))
+		return nil, types.NewError(fmt.Errorf("replicate adaptor: failed to decode response: %w", err), types.ErrorCodeBadResponseBody)
 	}
 
 	if prediction.Error != nil {
