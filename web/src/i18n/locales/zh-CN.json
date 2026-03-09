@@ -2813,6 +2813,10 @@
     "缓存写": "缓存写",
     "写": "写",
     "根据 Anthropic 协定，/v1/messages 的输入 tokens 仅统计非缓存输入，不包含缓存读取与缓存写入 tokens。": "根据 Anthropic 协定，/v1/messages 的输入 tokens 仅统计非缓存输入，不包含缓存读取与缓存写入 tokens。",
-    "未匹配到模型，按回车键可将「{{name}}」作为自定义模型名添加": "未匹配到模型，按回车键可将「{{name}}」作为自定义模型名添加"
+    "未匹配到模型，按回车键可将「{{name}}」作为自定义模型名添加": "未匹配到模型，按回车键可将「{{name}}」作为自定义模型名添加",
+    "page-title-home": "在一个平台探索所有 AI 聊天、音频、图像及视频 API | AIAI.com API",
+    "page-desc-home": "AIAI.com API 将顶级 AI 聊天、音频、图像和视频生成器 API 整合为一个易于使用的解决方案。立即免费试用这些多模态 AI API！",
+    "page-title-models-api-directory": "终极 AI 模型 API 目录与价格比较 2026 | AIAI.com API",
+    "page-desc-models-api-directory": "探索并比较 100 多个顶级 AI API，包括 LLM、大模型图像生成和多模态模型。查看 OpenAI、DeepSeek 和 Claude API 的定价、免费层级以及集成文档。"
   }
 }

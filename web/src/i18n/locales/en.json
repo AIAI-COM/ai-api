@@ -3063,6 +3063,10 @@
     "Well-Known URL 必须以 http:// 或 https:// 开头": "Well-Known URL must start with http:// or https://",
     "whsec_xxx 的 Webhook 签名密钥，敏感信息不显示": "Webhook signature key for whsec_xxx, sensitive information not displayed",
     "Worker地址": "Worker Address",
-    "Worker密钥": "Worker Key"
+    "Worker密钥": "Worker Key",
+    "page-title-home": "Explore ALL AI Chat, Audio, Image & Video APIs in ONE Platform | AIAI.com API",
+    "page-desc-home": "AIAI.com API combines the best AI chat, audio, image, and video generator APIs into one easy-to-use solution. Try these multimodal AI APIs for free now!",
+    "page-title-models-api-directory": "The Ultimate AI Model API Directory & Pricing Comparison 2026 | AIAI.com API",
+    "page-desc-models-api-directory": "Discover and compare 100+ top AI APIs including LLMs, image generation, and multimodal models. Check OpenAI, DeepSeek, and Claude API pricing, free tiers, and integration docs."
   }
 }

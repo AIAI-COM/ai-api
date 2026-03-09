@@ -33,6 +33,8 @@ import {
   getSystemName,
   showError,
   setStatusData,
+  getSTitle,
+  getSDescription,
 } from '../../helpers';
 import { UserContext } from '../../context/User';
 import { StatusContext } from '../../context/Status';
@@ -102,9 +104,28 @@ const PageLayout = () => {
   useEffect(() => {
     loadUser();
     loadStatus().catch(console.error);
-    let systemName = getSystemName();
-    if (systemName) {
-      document.title = systemName;
+    const savedLang = localStorage.getItem('i18nextLng');
+    if (savedLang) {
+      i18n.changeLanguage(savedLang);
+    }
+  }, [i18n]);
+
+  useEffect(() => {
+    const title = getSTitle();
+    if (title) {
+      document.title = title;
+    }
+    const description = getSDescription();
+    if (description) {
+      let metaDescription = document.querySelector('meta[name="description"]');
+      if (metaDescription) {
+        metaDescription.setAttribute('content', description);
+      } else {
+        metaDescription = document.createElement('meta');
+        metaDescription.name = 'description';
+        metaDescription.content = description;
+        document.head.appendChild(metaDescription);
+      }
     }
     let logo = getLogo();
     if (logo) {
@@ -113,11 +134,7 @@ const PageLayout = () => {
         linkElement.href = logo;
       }
     }
-    const savedLang = localStorage.getItem('i18nextLng');
-    if (savedLang) {
-      i18n.changeLanguage(savedLang);
-    }
-  }, [i18n]);
+  }, [location.pathname, i18n.language]);
 
   return (
     <Layout

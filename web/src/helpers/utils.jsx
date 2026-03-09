@@ -27,6 +27,7 @@ import {
 } from '../constants/playground.constants';
 import { TABLE_COMPACT_MODES_KEY } from '../constants';
 import { MOBILE_BREAKPOINT } from '../hooks/common/useIsMobile';
+import i18n from '../i18n/i18n';
 
 const HTMLToastContent = ({ htmlContent }) => {
   return <div dangerouslySetInnerHTML={{ __html: htmlContent }} />;
@@ -67,6 +68,50 @@ export function getUserIdFromLocalStorage() {
 
 export function getFooterHTML() {
   return localStorage.getItem('footer_html');
+}
+
+export function getSEOConfig() {
+  let config = localStorage.getItem('seo_config');
+  try {
+    return config ? JSON.parse(config) : {};
+  } catch (e) {
+    console.error('解析 SEO 配置失败:', e);
+    return {};
+  }
+}
+
+export function getSTitle() {
+  const path = window.location.pathname;
+  const config = getSEOConfig();
+  let title = '';
+  if (config[path] && config[path].title) {
+    title = config[path].title;
+  } else {
+    let s_title = localStorage.getItem('s_title');
+    if (s_title) {
+      title = s_title;
+    } else {
+      title = getSystemName();
+    }
+  }
+  return i18n.t(title);
+}
+
+export function getSDescription() {
+  const path = window.location.pathname;
+  const config = getSEOConfig();
+  let description = '';
+  if (config[path] && config[path].description) {
+    description = config[path].description;
+  } else {
+    let s_description = localStorage.getItem('s_description');
+    if (s_description) {
+      description = s_description;
+    } else {
+      description = '';
+    }
+  }
+  return description ? i18n.t(description) : '';
 }
 
 export async function copy(text) {

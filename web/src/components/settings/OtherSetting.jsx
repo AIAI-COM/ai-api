@@ -44,6 +44,9 @@ const OtherSetting = () => {
     [LEGAL_USER_AGREEMENT_KEY]: '',
     [LEGAL_PRIVACY_POLICY_KEY]: '',
     SystemName: '',
+    STitle: '',
+    SDescription: '',
+    SEOConfig: '',
     Logo: '',
     Footer: '',
     About: '',
@@ -77,6 +80,9 @@ const OtherSetting = () => {
     [LEGAL_USER_AGREEMENT_KEY]: false,
     [LEGAL_PRIVACY_POLICY_KEY]: false,
     SystemName: false,
+    STitle: false,
+    SDescription: false,
+    SEOConfig: false,
     Logo: false,
     HomePageContent: false,
     About: false,
@@ -187,17 +193,17 @@ const OtherSetting = () => {
     try {
       setLoadingInput((loadingInput) => ({
         ...loadingInput,
-        HomePageContent: true,
+        [key]: true,
       }));
       await updateOption(key, inputs[key]);
-      showSuccess('首页内容已更新');
+      showSuccess(t('设置已更新'));
     } catch (error) {
-      console.error('首页内容更新失败', error);
-      showError('首页内容更新失败');
+      console.error(t('更新失败'), error);
+      showError(t('更新失败'));
     } finally {
       setLoadingInput((loadingInput) => ({
         ...loadingInput,
-        HomePageContent: false,
+        [key]: false,
       }));
     }
   };
@@ -430,10 +436,51 @@ const OtherSetting = () => {
                 onChange={handleInputChange}
               />
               <Button
-                onClick={submitSystemName}
+                onClick={() => submitOption('SystemName')}
                 loading={loadingInput['SystemName']}
               >
                 {t('设置系统名称')}
+              </Button>
+              <Form.Input
+                label={t('SEO Title (默认)')}
+                placeholder={t('在此输入默认 SEO Title')}
+                field={'STitle'}
+                onChange={handleInputChange}
+                helpText={t('留空则使用系统名称作为默认标题。支持输入多语言 Key (如 "仪表盘")。')}
+              />
+              <Button
+                onClick={() => submitOption('STitle')}
+                loading={loadingInput['STitle']}
+              >
+                {t('设置 SEO Title')}
+              </Button>
+              <Form.Input
+                label={t('SEO Description (默认)')}
+                placeholder={t('在此输入默认 SEO Description')}
+                field={'SDescription'}
+                onChange={handleInputChange}
+                helpText={t('支持输入多语言 Key。')}
+              />
+              <Button
+                onClick={() => submitOption('SDescription')}
+                loading={loadingInput['SDescription']}
+              >
+                {t('设置 SEO Description')}
+              </Button>
+              <Form.TextArea
+                label={t('SEO 分页面配置 (JSON)')}
+                placeholder={t('在此输入 JSON 格式的分页面配置，例如：{"/login": {"title": "登录", "description": "登录页面"}}')}
+                field={'SEOConfig'}
+                onChange={handleInputChange}
+                style={{ fontFamily: 'JetBrains Mono, Consolas' }}
+                autosize={{ minRows: 4, maxRows: 8 }}
+                helpText={t('键为页面路径，值为包含 title 和 description 的对象。支持使用多语言 Key。')}
+              />
+              <Button
+                onClick={() => submitOption('SEOConfig')}
+                loading={loadingInput['SEOConfig']}
+              >
+                {t('设置 SEO 分页面配置')}
               </Button>
               <Form.Input
                 label={t('Logo 图片地址')}
